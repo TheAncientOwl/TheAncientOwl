@@ -1,5 +1,5 @@
 <div align="center">
-    <img src="./images/cover-image-420.webp" width="600" alt="Tech Stack Header" />
+    <img src="./images/cover-image-10000.webp" width="600" alt="Tech Stack Header" />
     <table>
         <tr>
             <td align="center">
