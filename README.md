@@ -136,9 +136,9 @@
 
 # 🦉 Owl's Workshop
 
-## ⚡ 🪵 Fluxion
+## 🪵🦫 Beaver
 
-[⚡ 🪵 Fluxion](https://github.com/TheAncientOwl/fluxion)
+[🪵🦫 Beaver](https://github.com/TheAncientOwl/beaver)
 
 <table>
     <tr><h3>🛠️ Tech Stack</h3></tr>
@@ -154,7 +154,7 @@
 ### 📌 Summary
 
 <p>
-    ⚡ <b>Fluxion</b> is a lightning-fast, high-performance cross-platform log viewer built to effortlessly handle and analyze massive log files.<br>
+    ⚡ <b>Beaver</b> is a lightning-fast, high-performance cross-platform log viewer built to effortlessly handle and analyze massive log files.<br>
     🔌 Designed with a modular architecture, it separates its rendering interface from heavy-lifting logic through a robust <b>plugin API</b>.<br>
     🚀 Leverages memory-mapped I/O, parallel worker threads with <b>Google RE2</b>, and custom file segmentation for zero-lag navigation across gigabytes of data.<br>
 </p>
